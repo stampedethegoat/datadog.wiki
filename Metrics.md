@@ -1,5 +1,6 @@
 <details>
 <summary>High Level Overview</summary>
+
 ![birds-eye-view](https://cl.ly/91ab40/Image%202019-04-20%20at%2011.04.01%20AM.png)
 ![metrics-intake](https://cl.ly/c332f9/Image%202019-04-20%20at%2011.19.15%20AM.png)
 
