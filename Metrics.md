@@ -69,3 +69,12 @@
 ![where-we-are-going](https://cl.ly/70c026/Image%202019-04-20%20at%2011.39.16%20AM.png)
 
 </details>
+
+<details>
+<summary>Other Notes</summary>
+
+* Metric Intake - everything that is being submitted via the agent/api
+* Metric Query - space/time functions and aggregations
+* Metric Storage - all of the data that is stored in the s3 buckets/caching
+* Metric Aggregation - distribution metrics and histograms
+</details>
