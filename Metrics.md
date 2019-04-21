@@ -3,6 +3,10 @@
 
 ![birds-eye-view](https://cl.ly/91ab40/Image%202019-04-20%20at%2011.04.01%20AM.png)
 ![metrics-intake](https://cl.ly/c332f9/Image%202019-04-20%20at%2011.19.15%20AM.png)
+* receives a JSON packet (propjoe) <-- checks it
+* Puts that packet inside the Intake queue (usually Nicky) --> Checks it, figures out the tags etc.
+* Values from Nicky goes into Kafka, Context, data and value
+* Contexts goes to HMS Resolver and PShards (Maps context keyes)
 
 ![datastores](https://cl.ly/d1153a/Image%202019-04-20%20at%2011.09.54%20AM.png)
 </details>
