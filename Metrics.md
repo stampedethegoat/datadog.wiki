@@ -44,6 +44,7 @@
 
 <details>
 <summary>Metric Query</summary>
+
 ![query-process](https://cl.ly/2f6028/Image%202019-04-20%20at%2011.21.15%20AM.png)
 ![aggregation](https://cl.ly/384bb0/Image%202019-04-20%20at%2011.32.05%20AM.png)
 ![when-to-aggregate](https://cl.ly/259b68/Image%202019-04-20%20at%2011.32.43%20AM.png)
@@ -52,12 +53,14 @@
 
 <details>
 <summary>Marlo</summary>
+
 ![marlo](https://cl.ly/0da912/Image%202019-04-20%20at%2011.33.37%20AM.png)
 
 </details>
 
 <details>
 <summary>Rocky, Slicer, and Killing PShards</summary>
+
 ## Rocky
 ![rocky-short-term](https://cl.ly/100996/Image%202019-04-20%20at%2011.37.24%20AM.png)
 ![rocky-long-term](https://cl.ly/7cee70/Image%202019-04-20%20at%2011.36.41%20AM.png)
